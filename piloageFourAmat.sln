@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "piloageFourAmat", "piloageFourAmat\piloageFourAmat.vcxproj", "{23F5D90F-320A-4EBD-B5BD-A1CC3FDAFCF7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{23F5D90F-320A-4EBD-B5BD-A1CC3FDAFCF7}.Debug|x64.ActiveCfg = Debug|x64
+		{23F5D90F-320A-4EBD-B5BD-A1CC3FDAFCF7}.Debug|x64.Build.0 = Debug|x64
+		{23F5D90F-320A-4EBD-B5BD-A1CC3FDAFCF7}.Release|x64.ActiveCfg = Release|x64
+		{23F5D90F-320A-4EBD-B5BD-A1CC3FDAFCF7}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF656476-1F35-4CAB-B800-E19CF5A28276}
+	EndGlobalSection
+EndGlobal
